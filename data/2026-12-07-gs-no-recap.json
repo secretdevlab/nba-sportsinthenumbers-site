@@ -1,0 +1,179 @@
+{
+  "key": "2026-12-07-gs-no-recap",
+  "videoId": "ailHwwdWqCs",
+  "type": "recap",
+  "title": "Steph Curry Returns, Drops 47, Hits His First 7 Threes",
+  "game": {
+    "away": "Golden State Warriors",
+    "awayAbbr": "GS",
+    "home": "New Orleans Pelicans",
+    "homeAbbr": "NO",
+    "date": "2026-12-07",
+    "finalScore": "GS 120, NO 119"
+  },
+  "resultsNotice": "Final stats, locked Dec 8, 2026, 8:15 AM PT.",
+  "stats": [
+    {
+      "label": "Final score",
+      "value": "GS 120, NO 119 (GS 12-10, NO 7-17)",
+      "meaning": "Golden State won a one-point game on the road.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Quarter-by-quarter",
+      "value": "GS 23-33-35-29 = 120; NO 20-34-33-32 = 119",
+      "meaning": "The lead changed hands late, and Golden State finished one point ahead.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Stephen Curry (GS)",
+      "value": "47 PTS, 14-21 FG, 9-12 3PT, 10-11 FT (made his first 7 threes)",
+      "meaning": "Back from 9 games out, Curry scored 47 on 21 shots.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Rest of the Warriors from three",
+      "value": "5-23 (team 14-35)",
+      "meaning": "Curry made 9 of 12 threes; the other Warriors made 5 of 23.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Other scorers",
+      "value": "Zion Williamson (NO): 29 PTS, 9 REB; Charles Bassey (GS): 14 PTS, 11 REB",
+      "meaning": "Bassey's layup with 30 seconds left, assisted by Curry, put the Warriors ahead for good.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        },
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Turning point",
+      "value": "Warriors trailed 107-114 with 4:25 left in the 4th, then closed on a 13-5 run",
+      "meaning": "Down 7 with 4:25 left, Golden State closed on a 13-5 run.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Field goals",
+      "value": "GS 41% (40-98), NO 44% (39-88)",
+      "meaning": "Golden State shot worse from the field but still won.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Offensive rebounds",
+      "value": "GS 21, NO 5",
+      "meaning": "Golden State shot worse but grabbed 16 more offensive rebounds.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    },
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "Preview line GS -2.5, total 231.5; closing GS -3.5, total 234.5. GS won by 1; 239 points scored",
+      "meaning": "Curry played and the Warriors won on the road, but by just 1.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "value": "Warriors host the Denver Nuggets on Thursday; Pelicans visit the Brooklyn Nets on Thursday",
+      "meaning": "Golden State hosts Denver on Thursday.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612070NOP.html"
+        }
+      ]
+    }
+  ],
+  "previewCheck": "Our Dec 7 preview called Curry's status the big question; he played and scored 47. The Warriors were 2-8 on the road and won anyway. But favored by 2.5 in our preview, they won by just 1.",
+  "relatedPreview": "2026-12-07-gs-no-preview",
+  "photoCredits": [
+    "Player headshots: NBA.com (official 2026-27 headshots)",
+    "Team logos: official team logos"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Hoops In the Numbers official channel palette",
+  "note": "Sampled from the live YouTube channel avatar (data/brand/channel_avatar_900.jpg). This replaces the mockup palette in the site seed (orange #F37021, logo_stacked_600.png, and banner_2560x1440.png). Those mockup files are not part of this site.",
+  "colors": {
+    "orange": {
+      "hex": "#FD7108",
+      "use": "Primary accent: links, slanted tabs, rules, buttons, italic accent words"
+    },
+    "black": {
+      "hex": "#000000",
+      "use": "Page background. The avatar is pure black and is placed on black so it blends. It is not recolored."
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "use": "Primary text"
+    },
+    "gray": {
+      "hex": "#E0E0E1",
+      "use": "Secondary text"
+    },
+    "shade": {
+      "hex": "#45220D",
+      "use": "Subtle borders and shading"
+    },
+    "lossRed": {
+      "hex": "#FF4D4D",
+      "use": "Semantic only: loss markers (L, L2) and the word out on injury lines. Chosen so the indicator stays readable on black. Not used for anything else."
+    }
+  },
+  "fonts": {
+    "family": "Montserrat (self-hosted)",
+    "headings": "Black (900) and ExtraBold (800)",
+    "accent": "Black Italic and ExtraBold Italic for accent words such as Numbers"
+  },
+  "assets": {
+    "channel_avatar_900.jpg": "Official YouTube channel avatar, 900x900, pure black background. Used for the header, hero, favicon, apple-touch icon, and the default Open Graph image.",
+    "channel_banner_2560.jpg": "Official YouTube channel banner, 2560x424. Used for the home hero."
+  }
+}

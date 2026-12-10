@@ -1,0 +1,234 @@
+{
+  "key": "2026-12-05-misleading-records",
+  "videoId": "uAEMVj3-IhA",
+  "type": "long",
+  "title": "The Most Misleading Records in the NBA Right Now (76ers, Celtics, Raptors)",
+  "statsAsOf": "Through games of Fri Dec 4, 2026",
+  "definitions": {
+    "Expected record": "Basketball-Reference's Pythagorean win-loss estimate, based on points scored and allowed.",
+    "Gap": "Actual wins minus expected wins. A positive gap means more wins than the scoring margin suggests.",
+    "Net rating": "Points scored minus points allowed per 100 possessions."
+  },
+  "stats": [
+    {
+      "label": "League-wide",
+      "value": "27 of 30 teams are within 2 wins of their expected record. Only PHI (+5), MIA (+3) and TOR (-3) are further off.",
+      "meaning": "Most records match how teams have actually played; these three are the outliers.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ]
+    },
+    {
+      "label": "76ers",
+      "value": "18-6 (expected 13-11), point differential +39, net rating 12th, 12-1 in single-digit games",
+      "meaning": "The East's top seed plays like the NBA's 12th-best team. 12-1 in tight games is very hard to keep up.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Heat",
+      "value": "14-7 (expected 11-10), won 4 straight, net rating +1.4 (13th)",
+      "meaning": "A winning team, not an elite one. The record is running ahead of the team.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Nuggets",
+      "value": "11-9 (expected 9-11), point differential -21, 7-1 in single-digit games, 4-8 in games decided by 10+",
+      "meaning": "A winning record with a losing margin. When Denver loses, it loses big.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "Basketball-Reference (2026-27 expanded standings)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_standings.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Lakers",
+      "value": "17-5 (expected 15-7), net rating 8th",
+      "meaning": "Good team, not quite 17-5 good.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ]
+    },
+    {
+      "label": "Mavericks",
+      "value": "12-10 (expected 10-12)",
+      "meaning": "Two wins of good fortune.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ]
+    },
+    {
+      "label": "Raptors",
+      "value": "8-13 (expected 11-10), point differential +19, 2-8 in single-digit games",
+      "meaning": "3 wins lost to bad luck, most in the NBA. Plays like a .500 team, not 5 games under. Get healthy, and this team should climb.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Celtics",
+      "value": "14-8 (expected 16-6), point differential +178 (best in the East), net rating +8.4 (4th), 1-3 in games decided by 3 or less",
+      "meaning": "The East's best margin is stuck at the 5 seed.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Thunder",
+      "value": "11-11 (expected 12-10), point differential +42",
+      "meaning": "Better than 11-11, just not by much.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "label": "Clippers",
+      "value": "5-16 (expected 7-14), 1-4 in games decided by 3 or less, 1-10 on the road",
+      "meaning": "Unlucky, but still not good.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        },
+        {
+          "name": "Basketball-Reference (2026-27 expanded standings)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_standings.html"
+        }
+      ]
+    },
+    {
+      "label": "Jazz",
+      "value": "5-18 (expected 7-16), hardest schedule in the NBA (Basketball-Reference SOS)",
+      "meaning": "Expect a few more wins, not a turnaround.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Intro: the biggest gap in the NBA"
+    },
+    {
+      "time": "0:31",
+      "title": "How to catch a lying record"
+    },
+    {
+      "time": "1:27",
+      "title": "The luck meter: all 30 teams"
+    },
+    {
+      "time": "1:44",
+      "title": "76ers: too good to be true?"
+    },
+    {
+      "time": "2:34",
+      "title": "Heat: hot streak, thin margin"
+    },
+    {
+      "time": "3:06",
+      "title": "Nuggets: winning while outscored"
+    },
+    {
+      "time": "3:41",
+      "title": "Lakers + Mavericks"
+    },
+    {
+      "time": "4:11",
+      "title": "Raptors: the unluckiest team"
+    },
+    {
+      "time": "4:55",
+      "title": "Celtics: best margin in the East (+ Thunder)"
+    },
+    {
+      "time": "6:09",
+      "title": "Clippers"
+    },
+    {
+      "time": "6:33",
+      "title": "Jazz: the toughest schedule"
+    },
+    {
+      "time": "6:57",
+      "title": "Mirror image: Nuggets vs. Raptors"
+    },
+    {
+      "time": "7:16",
+      "title": "What would change our minds"
+    },
+    {
+      "time": "7:33",
+      "title": "Who's due to fall, who's due to rise"
+    },
+    {
+      "time": "8:03",
+      "title": "Recap + your call"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

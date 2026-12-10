@@ -1,0 +1,445 @@
+[
+  {
+    "key": "2026-12-06-lal-okc-preview",
+    "videoId": "xsmxvRfyl18",
+    "url": "https://www.youtube.com/watch?v=xsmxvRfyl18",
+    "title": "Lakers Are 17-5, Thunder 11-11. Why Only -2.5?",
+    "publishedAt": "2026-12-05T00:01:30-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Los Angeles Lakers",
+      "awayAbbr": "LAL",
+      "home": "Oklahoma City Thunder",
+      "homeAbbr": "OKC",
+      "date": "2026-12-06",
+      "tipTimePT": "4:00 PM PT",
+      "venue": "Paycom Center"
+    },
+    "playersFeatured": [
+      "Luka Doncic",
+      "Shai Gilgeous-Alexander"
+    ],
+    "summary": "Lakers at Thunder, Sun Dec 6, 4:00 PM PT. LA is 17-5, OKC is 11-11, and DraftKings has the Lakers as just a 2.5-point road favorite. The line hasn't moved since it opened, and ESPN's matchup predictor leans Thunder.",
+    "statsFile": "2026-12-06-lal-okc-preview.json",
+    "thumbnail": "2026-12-06-lal-okc-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-05-mem-por-preview",
+    "videoId": "GKO-qZeIt-M",
+    "url": "https://www.youtube.com/watch?v=GKO-qZeIt-M",
+    "title": "Memphis Has the NBA's Most Road Wins. Can Portland Stop Them?",
+    "publishedAt": "2026-12-05T00:01:33-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Memphis Grizzlies",
+      "awayAbbr": "MEM",
+      "home": "Portland Trail Blazers",
+      "homeAbbr": "POR",
+      "date": "2026-12-05",
+      "tipTimePT": "7:00 PM PT",
+      "event": "NBA Cup",
+      "venue": "Moda Center"
+    },
+    "playersFeatured": [
+      "Ty Jerome",
+      "Deni Avdija"
+    ],
+    "summary": "Grizzlies at Trail Blazers, Sat Dec 5, 7:00 PM PT (NBA Cup, Prime Video). Memphis has the NBA's most road wins this season (10, at 10-3) but has lost three straight, and Portland is without Damian Lillard.",
+    "statsFile": "2026-12-05-mem-por-preview.json",
+    "thumbnail": "2026-12-05-mem-por-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-06-phx-hou-preview",
+    "videoId": "GXR1PWuiYvM",
+    "url": "https://www.youtube.com/watch?v=GXR1PWuiYvM",
+    "title": "Rockets Are 12-1 at Home. Can the Suns Stop Them?",
+    "publishedAt": "2026-12-05T16:16:15-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Phoenix Suns",
+      "awayAbbr": "PHX",
+      "home": "Houston Rockets",
+      "homeAbbr": "HOU",
+      "date": "2026-12-06",
+      "tipTimePT": "12:30 PM PT",
+      "venue": "Toyota Center"
+    },
+    "playersFeatured": [
+      "Devin Booker",
+      "Kevin Durant"
+    ],
+    "summary": "Suns at Rockets, Sun Dec 6, 12:30 PM PT, Toyota Center. Houston is 12-1 at home and has won five straight, but Phoenix already beat the Rockets once this season. DraftKings has Houston -9.5, and the line has moved a point toward the Rockets.",
+    "statsFile": "2026-12-06-phx-hou-preview.json",
+    "thumbnail": "2026-12-06-phx-hou-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-06-orl-cle-preview",
+    "videoId": "Rou96lQXxUU",
+    "url": "https://www.youtube.com/watch?v=Rou96lQXxUU",
+    "title": "The Magic Are 1-6 at Home but 9-4 on the Road. Cavs Beware?",
+    "publishedAt": "2026-12-05T16:16:18-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Orlando Magic",
+      "awayAbbr": "ORL",
+      "home": "Cleveland Cavaliers",
+      "homeAbbr": "CLE",
+      "date": "2026-12-06",
+      "tipTimePT": "3:00 PM PT",
+      "venue": "Rocket Mortgage FieldHouse"
+    },
+    "playersFeatured": [
+      "Donovan Mitchell",
+      "Franz Wagner"
+    ],
+    "summary": "Magic at Cavaliers, Sun Dec 6, 3:00 PM PT, Rocket Mortgage FieldHouse. Orlando has won just one home game all season but is 9-4 on the road and has won three straight away from home. DraftKings has Cleveland -3.5, so the books expect a close game.",
+    "statsFile": "2026-12-06-orl-cle-preview.json",
+    "thumbnail": "2026-12-06-orl-cle-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-04-sas-dal-recap",
+    "videoId": "u_RKjnXfBPA",
+    "url": "https://www.youtube.com/watch?v=u_RKjnXfBPA",
+    "title": "Flagg & Gafford Scored 70. Wemby's Spurs Still Won.",
+    "publishedAt": "2026-12-05T16:16:21-08:00",
+    "type": "recap",
+    "game": {
+      "away": "San Antonio Spurs",
+      "awayAbbr": "SAS",
+      "home": "Dallas Mavericks",
+      "homeAbbr": "DAL",
+      "date": "2026-12-04",
+      "finalScore": "SAS 129, DAL 122",
+      "event": "NBA Cup quarterfinal",
+      "venue": "American Airlines Center"
+    },
+    "playersFeatured": [
+      "Victor Wembanyama",
+      "Cooper Flagg",
+      "Daniel Gafford",
+      "Dylan Harper",
+      "De'Aaron Fox"
+    ],
+    "summary": "Cooper Flagg and Daniel Gafford combined for 70 points, and Dallas still lost. Victor Wembanyama scored 40, Dylan Harper tied his career high with 31, and De'Aaron Fox posted his first triple-double since 2018. With the game tied 108-108 and 4:47 left, San Antonio closed on a 17-4 run capped by a Wembanyama 3. The Spurs are into the NBA Cup semifinals for the second straight year and will face the Portland-Memphis winner.",
+    "statsFile": "2026-12-04-sas-dal-recap.json",
+    "thumbnail": "2026-12-04-sas-dal-recap_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-05-misleading-records",
+    "videoId": "uAEMVj3-IhA",
+    "url": "https://www.youtube.com/watch?v=uAEMVj3-IhA",
+    "title": "The Most Misleading Records in the NBA Right Now (76ers, Celtics, Raptors)",
+    "publishedAt": "2026-12-05T17:31:17-08:00",
+    "type": "long",
+    "game": null,
+    "playersFeatured": [
+      "Tyrese Maxey",
+      "Giannis Antetokounmpo",
+      "Nikola Jokić",
+      "Luka Dončić",
+      "Scottie Barnes",
+      "Jayson Tatum"
+    ],
+    "summary": "The 76ers are 18-6 and first in the East, but their point differential says they should be 13-11. That five-win gap is the biggest in the NBA. We break down 8 teams whose records don't match how well they've actually played, using point differential, Basketball-Reference's expected record, close games, strength of schedule and injuries, then call who's due to rise and who's due to fall.",
+    "statsFile": "2026-12-05-misleading-records.json",
+    "thumbnail": "2026-12-05-misleading-records_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-04-phi-atl-recap",
+    "videoId": "Cge84qTG0c0",
+    "url": "https://www.youtube.com/watch?v=Cge84qTG0c0",
+    "title": "Hawks Erase a 13-Point 76ers Lead With a 30-8 Run",
+    "publishedAt": "2026-12-05T17:31:24-08:00",
+    "type": "recap",
+    "game": {
+      "away": "Philadelphia 76ers",
+      "awayAbbr": "PHI",
+      "home": "Atlanta Hawks",
+      "homeAbbr": "ATL",
+      "date": "2026-12-04",
+      "finalScore": "ATL 107, PHI 98",
+      "event": "NBA Cup quarterfinal",
+      "venue": "State Farm Arena"
+    },
+    "playersFeatured": [
+      "LeBron James",
+      "Joel Embiid",
+      "Jalen Johnson",
+      "Aaron Wiggins"
+    ],
+    "summary": "Philadelphia led by 13 in the third quarter and still lost. Atlanta closed the third and opened the fourth on a 30-8 run, and Aaron Wiggins scored all 18 of his points in the fourth quarter off the bench. LeBron James had a season-high 28 and Joel Embiid added 24 for the 76ers. The Hawks are into the NBA Cup semifinals for the second time in three years and will face the Boston-Detroit winner.",
+    "statsFile": "2026-12-04-phi-atl-recap.json",
+    "thumbnail": "2026-12-04-phi-atl-recap_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-06-wsh-ny-preview",
+    "videoId": "b1YahidU3Zg",
+    "url": "https://www.youtube.com/watch?v=b1YahidU3Zg",
+    "title": "Wizards vs Knicks: Both Teams Lost 4 Straight. One Streak Ends Sunday",
+    "publishedAt": "2026-12-06T15:12:39-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Washington Wizards",
+      "awayAbbr": "WSH",
+      "home": "New York Knicks",
+      "homeAbbr": "NY",
+      "date": "2026-12-06",
+      "tipTimePT": "3:00 PM PT",
+      "venue": "Madison Square Garden"
+    },
+    "playersFeatured": [
+      "Jalen Brunson",
+      "Anthony Davis"
+    ],
+    "summary": "Wizards at Knicks, Sun Dec 6, 3:00 PM PT, Madison Square Garden. Both teams have lost four straight, and the Knicks had won six in a row right before their skid. New York is a 9.5-point favorite, and the biggest gap is defense: the Knicks rank 7th, the Wizards 25th.",
+    "statsFile": "2026-12-06-wsh-ny-preview.json",
+    "thumbnail": "2026-12-06-wsh-ny-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-06-lac-min-preview",
+    "videoId": "-d5fA7DEuBE",
+    "url": "https://www.youtube.com/watch?v=-d5fA7DEuBE",
+    "title": "The Wolves Are 17-6 and Anthony Edwards Has Played 4 Games",
+    "publishedAt": "2026-12-06T15:13:51-08:00",
+    "type": "preview",
+    "game": {
+      "away": "LA Clippers",
+      "awayAbbr": "LAC",
+      "home": "Minnesota Timberwolves",
+      "homeAbbr": "MIN",
+      "date": "2026-12-06",
+      "tipTimePT": "4:00 PM PT",
+      "venue": "Target Center"
+    },
+    "playersFeatured": [
+      "Anthony Edwards",
+      "Darius Garland",
+      "Ayo Dosunmu"
+    ],
+    "summary": "Clippers at Timberwolves, Sun Dec 6, 4:00 PM PT, Target Center. Minnesota is 17-6 and fourth in the West, while Anthony Edwards has played just four games. The secret: the NBA's No. 1 defense. The Clippers are 1-10 on the road and lost to Minnesota 124-122 on Wednesday.",
+    "statsFile": "2026-12-06-lac-min-preview.json",
+    "thumbnail": "2026-12-06-lac-min-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-05-mem-por-recap",
+    "videoId": "D0Scfp-Ad9w",
+    "url": "https://www.youtube.com/watch?v=D0Scfp-Ad9w",
+    "title": "Grizzlies Stun Favored Blazers With a 17-0 Run",
+    "publishedAt": "2026-12-06T15:13:54-08:00",
+    "type": "recap",
+    "game": {
+      "away": "Memphis Grizzlies",
+      "awayAbbr": "MEM",
+      "home": "Portland Trail Blazers",
+      "homeAbbr": "POR",
+      "date": "2026-12-05",
+      "finalScore": "MEM 102, POR 88",
+      "event": "NBA Cup quarterfinal",
+      "venue": "Moda Center"
+    },
+    "playersFeatured": [
+      "Cam Spencer",
+      "Ja Morant",
+      "Deni Avdija",
+      "Ty Jerome"
+    ],
+    "summary": "Portland was favored at home, but shot 36% from the field and 36% at the free-throw line. Down 28-20 early in the second quarter, Memphis ripped off a 17-0 run and never trailed again. Cam Spencer scored 24 off the bench with five 3-pointers and seven assists; Ja Morant scored a game-high 26 against his former team. Memphis snapped a three-game losing streak and hosts San Antonio on Tuesday in the NBA Cup semifinals.",
+    "statsFile": "2026-12-05-mem-por-recap.json",
+    "thumbnail": "2026-12-05-mem-por-recap_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-07-gs-no-preview",
+    "videoId": "_4Hwk0xuEMc",
+    "url": "https://www.youtube.com/watch?v=_4Hwk0xuEMc",
+    "title": "Warriors Are 2-8 on the Road, and Steph Curry Is Questionable",
+    "publishedAt": "2026-12-07T17:19:03-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Golden State Warriors",
+      "awayAbbr": "GS",
+      "home": "New Orleans Pelicans",
+      "homeAbbr": "NO",
+      "date": "2026-12-07",
+      "tipTimePT": "5:00 PM PT",
+      "venue": "Smoothie King Center"
+    },
+    "playersFeatured": [
+      "Stephen Curry",
+      "Zion Williamson"
+    ],
+    "summary": "Warriors at Pelicans, Mon Dec 7, 5:00 PM PT, Smoothie King Center. Golden State is 9-2 at home but just 2-8 on the road, and Stephen Curry is questionable with an oblique tear after missing nine straight games (the Warriors went 3-6 without him). Golden State is a 2.5-point favorite, and one edge for the Warriors: New Orleans' defense is tied for 26th.",
+    "statsFile": "2026-12-07-gs-no-preview.json",
+    "thumbnail": "2026-12-07-gs-no-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-07-mia-ind-preview",
+    "videoId": "XyKMn0oY7bg",
+    "url": "https://www.youtube.com/watch?v=XyKMn0oY7bg",
+    "title": "The Heat Have Won 9 of Their Last 10. So Why Is Indiana Favored?",
+    "publishedAt": "2026-12-07T17:19:05-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Miami Heat",
+      "awayAbbr": "MIA",
+      "home": "Indiana Pacers",
+      "homeAbbr": "IND",
+      "date": "2026-12-07",
+      "tipTimePT": "4:00 PM PT",
+      "venue": "Gainbridge Fieldhouse"
+    },
+    "playersFeatured": [
+      "Giannis Antetokounmpo",
+      "Pascal Siakam"
+    ],
+    "summary": "Heat at Pacers, Mon Dec 7, 4:00 PM PT, Gainbridge Fieldhouse. Miami has won nine of its last ten games, but the 8-14 Pacers are 1.5-point favorites at home, with Giannis Antetokounmpo questionable with a sore left toe. The total is 235.5, the highest on tonight's board: Miami plays at the fastest pace in the NBA and Indiana ranks fourth.",
+    "statsFile": "2026-12-07-mia-ind-preview.json",
+    "thumbnail": "2026-12-07-mia-ind-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-08-bos-atl-preview",
+    "videoId": "Evz0d8CurPg",
+    "url": "https://www.youtube.com/watch?v=Evz0d8CurPg",
+    "title": "Hawks Won by ONE in Boston. So Why Are the Celtics Favored?",
+    "publishedAt": "2026-12-08T09:01:00-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Boston Celtics",
+      "awayAbbr": "BOS",
+      "home": "Atlanta Hawks",
+      "homeAbbr": "ATL",
+      "date": "2026-12-08",
+      "tipTimePT": "4:00 PM PT",
+      "event": "NBA Cup semifinal",
+      "venue": "State Farm Arena"
+    },
+    "playersFeatured": [
+      "Jayson Tatum",
+      "Jalen Johnson"
+    ],
+    "summary": "Celtics at Hawks, Tue Dec 8, 4:00 PM PT, State Farm Arena: an NBA Cup semifinal. Atlanta won the first meeting 87-86 in Boston on Nov 27, yet Boston is a 5.5-point road favorite. The Hawks are without Luguentz Dort and CJ McCollum, no Celtics are on the injury report, and Boston's defense ranks 2nd in the NBA.",
+    "statsFile": "2026-12-08-bos-atl-preview.json",
+    "thumbnail": "2026-12-08-bos-atl-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-08-sa-mem-preview",
+    "videoId": "xX7vdx-j9Rs",
+    "url": "https://www.youtube.com/watch?v=xX7vdx-j9Rs",
+    "title": "The Grizzlies Are 11-3 on the Road… and 5-5 at Home. Uh-Oh.",
+    "publishedAt": "2026-12-08T09:01:02-08:00",
+    "type": "preview",
+    "game": {
+      "away": "San Antonio Spurs",
+      "awayAbbr": "SA",
+      "home": "Memphis Grizzlies",
+      "homeAbbr": "MEM",
+      "date": "2026-12-08",
+      "tipTimePT": "6:30 PM PT",
+      "event": "NBA Cup semifinal",
+      "venue": "FedExForum"
+    },
+    "playersFeatured": [
+      "Victor Wembanyama",
+      "Ty Jerome"
+    ],
+    "summary": "Spurs at Grizzlies, Tue Dec 8, 6:30 PM PT, FedExForum: an NBA Cup semifinal. Memphis is 11-3 on the road but only 5-5 at home, and tonight's game is in Memphis. Four Grizzlies are questionable, including leading scorer Ty Jerome, and the Spurs, who win by an NBA-best 10.4 points a game, are 8.5-point road favorites.",
+    "statsFile": "2026-12-08-sa-mem-preview.json",
+    "thumbnail": "2026-12-08-sa-mem-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-07-gs-no-recap",
+    "videoId": "ailHwwdWqCs",
+    "url": "https://www.youtube.com/watch?v=ailHwwdWqCs",
+    "title": "Steph Curry Returns, Drops 47, Hits His First 7 Threes",
+    "publishedAt": "2026-12-08T09:01:04-08:00",
+    "type": "recap",
+    "game": {
+      "away": "Golden State Warriors",
+      "awayAbbr": "GS",
+      "home": "New Orleans Pelicans",
+      "homeAbbr": "NO",
+      "date": "2026-12-07",
+      "finalScore": "GS 120, NO 119"
+    },
+    "playersFeatured": [
+      "Stephen Curry",
+      "Zion Williamson",
+      "Charles Bassey"
+    ],
+    "summary": "Stephen Curry missed nine straight games with a torn oblique, came back, and made his first seven 3-pointers. He finished with 47 points on 14-of-21 shooting (9-of-12 from three) while the rest of the Warriors went 5-of-23 from deep. New Orleans led 114-107 with 4:25 left, but Golden State closed on a 13-5 run, and Charles Bassey's layup with 30 seconds left (assisted by Curry) put the Warriors ahead for good. Zion Williamson had 29 points and 9 rebounds; Jalen Green scored 19 in his Pelicans debut.",
+    "statsFile": "2026-12-07-gs-no-recap.json",
+    "thumbnail": "2026-12-07-gs-no-recap_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-10-okc-phx-preview",
+    "videoId": "g1kyFir37Ow",
+    "url": "https://www.youtube.com/watch?v=g1kyFir37Ow",
+    "title": "The Thunder Lost 7 of 10… and They're Still Favored?",
+    "publishedAt": "2026-12-09T16:14:33-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Oklahoma City Thunder",
+      "awayAbbr": "OKC",
+      "home": "Phoenix Suns",
+      "homeAbbr": "PHX",
+      "date": "2026-12-10",
+      "tipTimePT": "6:00 PM PT",
+      "venue": "Mortgage Matchup Center"
+    },
+    "playersFeatured": [
+      "Shai Gilgeous-Alexander",
+      "Devin Booker"
+    ],
+    "summary": "Thunder at Suns, Thu Dec 10, 6:00 PM PT, Mortgage Matchup Center, Phoenix. Oklahoma City has lost 7 of its last 10 and sits at 11-12, yet the Thunder are still road favorites. They're without Jalen Williams, Chet Holmgren and Cason Wallace, but they have Shai Gilgeous-Alexander (31.6 PPG) and a top-10 defense.",
+    "statsFile": "2026-12-10-okc-phx-preview.json",
+    "thumbnail": "2026-12-10-okc-phx-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-10-hou-lac-preview",
+    "videoId": "gheDTCDwQKc",
+    "url": "https://www.youtube.com/watch?v=gheDTCDwQKc",
+    "title": "The Clippers Lost 4 Games by 6 Total Points. Now the Rockets Come to Town",
+    "publishedAt": "2026-12-09T16:14:37-08:00",
+    "type": "preview",
+    "game": {
+      "away": "Houston Rockets",
+      "awayAbbr": "HOU",
+      "home": "LA Clippers",
+      "homeAbbr": "LAC",
+      "date": "2026-12-10",
+      "tipTimePT": "7:30 PM PT",
+      "venue": "Intuit Dome"
+    },
+    "playersFeatured": [
+      "Alperen Şengün",
+      "Darius Garland"
+    ],
+    "summary": "Rockets at Clippers, Thu Dec 10, 7:30 PM PT, Intuit Dome, Inglewood. The Clippers lost four of their last five games by a combined six points. Now Houston, riding the NBA's longest active win streak (6), comes to town as a 9.5-point favorite with the league's No. 1 offense.",
+    "statsFile": "2026-12-10-hou-lac-preview.json",
+    "thumbnail": "2026-12-10-hou-lac-preview_thumbnail.jpg"
+  },
+  {
+    "key": "2026-12-08-sa-mem-recap",
+    "videoId": "6Vy_jtuLYG0",
+    "url": "https://www.youtube.com/watch?v=6Vy_jtuLYG0",
+    "title": "Wembanyama Outscored Memphis by Himself in the 1st Quarter",
+    "publishedAt": "2026-12-09T16:14:41-08:00",
+    "type": "recap",
+    "game": {
+      "away": "San Antonio Spurs",
+      "awayAbbr": "SA",
+      "home": "Memphis Grizzlies",
+      "homeAbbr": "MEM",
+      "date": "2026-12-08",
+      "finalScore": "SA 109, MEM 91",
+      "event": "NBA Cup semifinal"
+    },
+    "playersFeatured": [
+      "Victor Wembanyama",
+      "Stephon Castle",
+      "Cedric Coward"
+    ],
+    "summary": "Victor Wembanyama outscored the entire Memphis team in the first quarter, 20-19, hitting all four of his made 3-pointers before the second quarter. He finished with 35 points, 14 rebounds and 3 blocks, and San Antonio led wire to wire: the Grizzlies never held a lead. Memphis cut it to 98-89 with 4:32 left, but Stephon Castle hit a 28-foot three, Isaiah Stewart was ejected after a flagrant foul and a technical, and the Spurs scored eight straight to go up 106-89. Castle added 20 points; Cedric Coward led Memphis with 17. The Spurs (20-5) face the Boston Celtics in the NBA Cup final on Friday in Indianapolis.",
+    "statsFile": "2026-12-08-sa-mem-recap.json",
+    "thumbnail": "2026-12-08-sa-mem-recap_thumbnail.jpg"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "key": "2026-12-10-hou-lac-preview",
+  "videoId": "gheDTCDwQKc",
+  "type": "preview",
+  "title": "The Clippers Lost 4 Games by 6 Total Points. Now the Rockets Come to Town",
+  "game": {
+    "away": "Houston Rockets",
+    "awayAbbr": "HOU",
+    "home": "LA Clippers",
+    "homeAbbr": "LAC",
+    "date": "2026-12-10",
+    "tipTimePT": "7:30 PM PT",
+    "venue": "Intuit Dome"
+  },
+  "preGameNotice": "Pre-game info as of Dec 9, 7:03 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 9, 7:03 AM PT",
+    "injuries": "Dec 9, 7:03 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "HOU -9.5; moneyline HOU -364 / LAC +290; total 220.5",
+      "meaning": "Rockets by 9.5: about a three-basket win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937117"
+        }
+      ],
+      "asOf": "Dec 9, 7:03 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Clippers' last 5 games",
+      "value": "L 104-105 vs NO, L 103-105 at GS, W 104-94 at PHX, L 122-124 vs MIN, L 104-105 at MIN",
+      "meaning": "Clippers lost 4 of their last 5 by 6 points total.",
+      "sources": [
+        {
+          "name": "ESPN team schedule and results",
+          "url": "https://www.espn.com/nba/schedule"
+        }
+      ],
+      "category": "form"
+    },
+    {
+      "label": "Records and form",
+      "value": "HOU 18-5 (W6, 8-2 last 10, 13-1 home, 5-4 road, 2nd in West); LAC 5-17 (L2, 1-9 last 10, 4-6 home, 14th in West)",
+      "meaning": "Rockets 6 straight wins, the NBA's longest active streak; Clippers 1-9 in last 10.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Offensive rating rank: Rockets 1st, Clippers 27th",
+      "meaning": "Rockets offense ranks 1st; Clippers 27th.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Alperen Şengün (HOU): 22.7 PPG (leads Rockets) vs Darius Garland (LAC): 19.7 PPG (leads Clippers)",
+      "meaning": "Sengun 22.7 vs. Garland 19.7.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "LAC: Bradley Beal, Jordan Miller, Yanic Konan Niederhauser out. HOU: none listed",
+      "meaning": "Rockets: nobody listed; Clippers without Beal.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937117"
+        }
+      ],
+      "asOf": "Dec 9, 7:03 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Season series: HOU won the first meeting 116-104 on Nov 23",
+      "meaning": "Houston won the first meeting by 12.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937117"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com; Jordan Miller headshot: ESPN"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

@@ -1,0 +1,102 @@
+{
+  "key": "2026-12-06-lac-min-preview",
+  "videoId": "-d5fA7DEuBE",
+  "type": "preview",
+  "title": "The Wolves Are 17-6 and Anthony Edwards Has Played 4 Games",
+  "game": {
+    "away": "LA Clippers",
+    "awayAbbr": "LAC",
+    "home": "Minnesota Timberwolves",
+    "homeAbbr": "MIN",
+    "date": "2026-12-06",
+    "tipTimePT": "4:00 PM PT",
+    "venue": "Target Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 6, 7:28 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 6, 7:28 AM PT",
+    "injuries": "Dec 6, 7:28 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "MIN -8.5 (opened -7.5); moneyline MIN -358 / LAC +286; total 215.5 (opened 221.5)",
+      "meaning": "Wolves by 8.5: the books expect a clear Minnesota win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937100"
+        }
+      ],
+      "asOf": "Dec 6, 7:28 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "MIN 17-6 (W3, 8-2 last 10, 4th in West); LAC 5-16 (1-10 on road, 2-8 last 10, 13th in West)",
+      "meaning": "Wolves are 17-6, and Edwards has played just 4 games. Wolves won 8 of 10; Clippers are 1-10 on the road.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Defensive rating: Wolves 1st. Clippers offensive rating: 26th (tied)",
+      "meaning": "No. 1 defense vs. the 26th-ranked offense.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Darius Garland (LAC): 19.9 PPG vs Ayo Dosunmu (MIN): 18.3 PPG",
+      "meaning": "Garland 19.9 vs. Dosunmu 18.3.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "MIN: Anthony Edwards, LaMelo Ball, Donte DiVincenzo, Jaylen Clark out. LAC: Bradley Beal, Yanic Konan Niederhauser, Jordan Miller out",
+      "meaning": "Minnesota is still missing Edwards and Ball.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937100"
+        }
+      ],
+      "asOf": "Dec 6, 7:28 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Minnesota leads 2-0 (MIN 127, LAC 101; MIN 124, LAC 122)",
+      "meaning": "Minnesota won both earlier meetings, including 124-122 at the Clippers on Wednesday.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937100"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Target Center: Bobak Ha'Eri, CC BY 3.0. https://commons.wikimedia.org/wiki/File:012308-TC-Twolves001.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

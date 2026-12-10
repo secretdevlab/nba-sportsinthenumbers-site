@@ -1,0 +1,156 @@
+{
+  "key": "2026-12-04-sas-dal-recap",
+  "videoId": "u_RKjnXfBPA",
+  "type": "recap",
+  "title": "Flagg & Gafford Scored 70. Wemby's Spurs Still Won.",
+  "game": {
+    "away": "San Antonio Spurs",
+    "awayAbbr": "SAS",
+    "home": "Dallas Mavericks",
+    "homeAbbr": "DAL",
+    "date": "2026-12-04",
+    "finalScore": "SAS 129, DAL 122",
+    "event": "NBA Cup quarterfinal",
+    "venue": "American Airlines Center"
+  },
+  "resultsNotice": "Final stats, locked Dec 5, 2026, 8:10 AM PT.",
+  "stats": [
+    {
+      "label": "Final score",
+      "value": "SAS 129, DAL 122 (SAS 19-5, DAL 12-10)",
+      "meaning": "70 points from 2 Mavs, and Dallas still lost by 7.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Quarter-by-quarter",
+      "value": "SAS 34-29-37-29 = 129; DAL 33-15-38-36 = 122",
+      "meaning": "Dallas scored just 15 points in the 2nd quarter; the game was decided late.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Victor Wembanyama (SAS)",
+      "value": "40 PTS, 13-21 FG, 11-13 FT, +17",
+      "meaning": "40 points on 13 of 21, and San Antonio was +17 with him.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Other Spurs",
+      "value": "Dylan Harper: 31 PTS (ties career high); De'Aaron Fox: 19 PTS, 10 REB, 13 AST (first triple-double since 2018)",
+      "meaning": "Harper 31 + Fox's first triple-double since 2018.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Mavericks scorers",
+      "value": "Cooper Flagg: 38 PTS, 10-10 FT, 8 AST; Daniel Gafford: 32 PTS, 11 REB",
+      "meaning": "Flagg and Gafford combined for 70 points, and Dallas still lost.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Turning point",
+      "value": "Tied 108-108 with 4:47 left, then a 17-4 Spurs run",
+      "meaning": "Tied at 108, then a 17-4 Spurs run decided it.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Shooting and rebounds",
+      "value": "FG%: SAS 53%, DAL 46%. Rebounds: DAL 50, SAS 39",
+      "meaning": "Spurs shot 53%; Dallas won the boards by 11 but lost.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    },
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "SAS -8.5 (SAS won by 7, Dallas covered); total 224.5 (251 points scored)",
+      "meaning": "Spurs by 7, short of the 8.5 spread; 251 points, way over.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "value": "Spurs into the NBA Cup semifinals, to face the Portland-Memphis winner",
+      "meaning": "Spurs reach the Cup semis for a 2nd straight year.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909451"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
+        }
+      ]
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com (official 2026-27 headshots)",
+    "Team logos: official team logos"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

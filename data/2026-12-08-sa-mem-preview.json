@@ -1,0 +1,106 @@
+{
+  "key": "2026-12-08-sa-mem-preview",
+  "videoId": "xX7vdx-j9Rs",
+  "type": "preview",
+  "title": "The Grizzlies Are 11-3 on the Road… and 5-5 at Home. Uh-Oh.",
+  "game": {
+    "away": "San Antonio Spurs",
+    "awayAbbr": "SA",
+    "home": "Memphis Grizzlies",
+    "homeAbbr": "MEM",
+    "date": "2026-12-08",
+    "tipTimePT": "6:30 PM PT",
+    "event": "NBA Cup semifinal",
+    "venue": "FedExForum"
+  },
+  "preGameNotice": "Pre-game info as of Dec 8, 6:58 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 8, 6:58 AM PT",
+    "injuries": "Dec 8, 6:45 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "SA -8.5 (opened -7.5); moneyline SA -354 / MEM +283; total 219.5",
+      "meaning": "Spurs by 8.5: about a three-basket win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        }
+      ],
+      "asOf": "Dec 8, 6:58 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "SA 19-5 (W2, 7-3 last 10, 9-2 road, 1st in West); MEM 16-8 (W1, 6-4 last 10, 5-5 home, 11-3 road, 5th in West)",
+      "meaning": "Grizzlies: 11-3 on the road, only 5-5 at home. Spurs won 7 of 10 and are 9-2 on the road.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Average margin of victory: Spurs +10.4 (1st), Grizzlies +7.3 (5th)",
+      "meaning": "Spurs win by 10.4 a game, best in the NBA.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Victor Wembanyama (SA): 31.4 PPG (3rd in NBA) vs Ty Jerome (MEM): 21.9 PPG (leads Grizzlies)",
+      "meaning": "Wembanyama 31.4 vs. Jerome 21.9.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "MEM: Ty Jerome, Cedric Coward, Jerami Grant, Scotty Pippen Jr. questionable; Cameron Boozer, GG Jackson, Richie Saunders out. SA: Tobias Harris, Jayden Quaintance out",
+      "meaning": "4 Grizzlies questionable, including top scorer Ty Jerome.",
+      "sources": [
+        {
+          "name": "NBA official injury report (Dec 8, 9:45 AM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_45AM.pdf"
+        }
+      ],
+      "asOf": "Dec 8, 6:45 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First meeting this season. Winner advances to the NBA Cup final",
+      "meaning": "The two teams haven't met yet this season. This is an NBA Cup semifinal, so the winner moves on to the final.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "FedExForum: Wbostic12, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Fedexforum_with_New_Scoreboard.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated.",
+  "relatedRecaps": [
+    "2026-12-08-sa-mem-recap"
+  ]
+}

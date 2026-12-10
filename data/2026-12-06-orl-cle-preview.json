@@ -1,0 +1,102 @@
+{
+  "key": "2026-12-06-orl-cle-preview",
+  "videoId": "Rou96lQXxUU",
+  "type": "preview",
+  "title": "The Magic Are 1-6 at Home but 9-4 on the Road. Cavs Beware?",
+  "game": {
+    "away": "Orlando Magic",
+    "awayAbbr": "ORL",
+    "home": "Cleveland Cavaliers",
+    "homeAbbr": "CLE",
+    "date": "2026-12-06",
+    "tipTimePT": "3:00 PM PT",
+    "venue": "Rocket Mortgage FieldHouse"
+  },
+  "preGameNotice": "Pre-game info as of Dec 5, 7:01 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 5, 7:01 AM PT",
+    "injuries": "Dec 5, 7:01 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "CLE -3.5; moneyline CLE -148 / ORL +125; total 221.5",
+      "meaning": "Cleveland by 3.5: the books expect a close game.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937098"
+        }
+      ],
+      "asOf": "Dec 5, 7:01 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "ORL 10-10 (1-6 home, 9-4 road, W3, 7-3 last 10, 7th in East); CLE 10-12 (W1, 4-6 last 10, 8th in East)",
+      "meaning": "Orlando is 1-6 at home but 9-4 on the road. Orlando is hot (7 of 10); Cleveland is 4-6.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Cleveland: 5th in offense, 24th in defense (offensive/defensive rating)",
+      "meaning": "Cleveland scores well but defends poorly (24th).",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Donovan Mitchell (CLE): 25.0 PPG vs Franz Wagner (ORL): 24.6 PPG",
+      "meaning": "Mitchell 25.0 vs. Wagner 24.6: nearly even.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "ORL: Paolo Banchero out; Jonathan Isaac, Noah Penda, Izaiyah Nelson game-time decisions. CLE: Evan Mobley, Norchad Omier, Nae'Qwan Tomlin out",
+      "meaning": "Both teams are missing a star.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937098"
+        }
+      ],
+      "asOf": "Dec 5, 7:01 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First of four meetings this season",
+      "meaning": "The two teams haven't met yet this season.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937098"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com (Norchad Omier: ESPN)",
+    "Rocket Mortgage FieldHouse: Erik Drost, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Rocket_Mortgage_FieldHouse_(51913051807).jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

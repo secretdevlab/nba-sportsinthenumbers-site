@@ -1,0 +1,115 @@
+{
+  "key": "2026-12-06-lal-okc-preview",
+  "videoId": "xsmxvRfyl18",
+  "type": "preview",
+  "title": "Lakers Are 17-5, Thunder 11-11. Why Only -2.5?",
+  "game": {
+    "away": "Los Angeles Lakers",
+    "awayAbbr": "LAL",
+    "home": "Oklahoma City Thunder",
+    "homeAbbr": "OKC",
+    "date": "2026-12-06",
+    "tipTimePT": "4:00 PM PT",
+    "venue": "Paycom Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 4, 9:40 PM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 4, 9:40 PM PT",
+    "injuries": "Dec 4, 9:40 PM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "LAL -2.5 (opened -2.5); moneyline LAL -136 / OKC +115; total 223.5 (opened 223.5)",
+      "meaning": "The books expect a close, high-scoring game. The line hasn't moved since it opened.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937101"
+        }
+      ],
+      "asOf": "Dec 4, 9:40 PM PT",
+      "category": "odds"
+    },
+    {
+      "label": "ESPN Matchup Predictor",
+      "value": "OKC 51.7%, LAL 48.3% (OKC 51.2%, LAL 48.8% at lock)",
+      "meaning": "ESPN's predictor gives the Thunder a slight edge, even though the Lakers are the betting favorite.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937101"
+        }
+      ],
+      "asOf": "Dec 4, 11:46 PM PT recheck",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "LAL 17-5 (W1, 7-3 last 10, 3rd in West); OKC 11-11 (L1, 3-7 last 10, 10th in West)",
+      "meaning": "A much better record, but only a 2.5-point favorite. The Lakers are rolling; the Thunder are sliding.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Offensive rating: LAL 118.9 (T-2nd), OKC 114.7 (13th). Defensive rating: LAL 113.1 (T-10th), OKC 112.8 (9th). Net rating: LAL +5.8 (8th), OKC +1.9 (12th)",
+      "meaning": "On paper, the Lakers have been the stronger team on both offense and net rating.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Luka Doncic (LAL): 36.3 PPG (1st in NBA), +8.5 BPM; Shai Gilgeous-Alexander (OKC): 32.0 PPG (3rd in NBA), +7.1 BPM",
+      "meaning": "Two of the NBA's top three scorers.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "OKC: Jalen Williams (out), Cason Wallace (out), Thomas Sorber (out), Jaylin Williams (out), Ajay Mitchell (day-to-day). LAL: Matisse Thybulle (day-to-day)",
+      "meaning": "Oklahoma City is badly short-handed.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937101"
+        }
+      ],
+      "asOf": "Dec 4, 9:40 PM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First of four meetings this season",
+      "meaning": "The two teams haven't met yet this season.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937101"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Paycom Center: Quintin Soloviev, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Paycom_Center_exterior_aerial_view.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

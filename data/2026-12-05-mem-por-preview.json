@@ -1,0 +1,119 @@
+{
+  "key": "2026-12-05-mem-por-preview",
+  "videoId": "GKO-qZeIt-M",
+  "type": "preview",
+  "title": "Memphis Has the NBA's Most Road Wins. Can Portland Stop Them?",
+  "game": {
+    "away": "Memphis Grizzlies",
+    "awayAbbr": "MEM",
+    "home": "Portland Trail Blazers",
+    "homeAbbr": "POR",
+    "date": "2026-12-05",
+    "tipTimePT": "7:00 PM PT",
+    "event": "NBA Cup",
+    "venue": "Moda Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 4, 9:40 PM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 4, 9:40 PM PT",
+    "injuries": "Dec 4, 9:40 PM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "POR -3.5 (opened -2.5); moneyline POR -162 / MEM +136; total 224.5 (opened 226.5)",
+      "meaning": "The books expect a close, high-scoring game. The line moved a point toward Portland.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        }
+      ],
+      "asOf": "Dec 4, 9:40 PM PT",
+      "category": "odds"
+    },
+    {
+      "label": "ESPN Matchup Predictor",
+      "value": "POR 59.7%, MEM 40.3% (POR 59.9%, MEM 40.1% at lock)",
+      "meaning": "ESPN's predictor favors the home team, Portland.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        }
+      ],
+      "asOf": "Dec 4, 11:46 PM PT recheck",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "MEM 15-8 (10-3 road, L3, 6-4 last 10); POR 15-7 (W1, 6-4 last 10)",
+      "meaning": "Most road wins in the NBA, but they've lost 3 straight. Same last-10 record, but Memphis is sliding.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Offensive rating: MEM 118.9 (tied 2nd), POR 116.9 (6th); defensive rating: MEM 111.7 (8th), POR 110.5 (6th). Net rating: MEM +7.2 (5th), POR +6.4 (6th)",
+      "meaning": "Portland's defense is a real problem for Memphis.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Ty Jerome (MEM): 22.3 PPG, 4.9 APG, +3.7 BPM; Deni Avdija (POR): 23.9 PPG, 7.1 RPG, 6.1 APG, +7.1 BPM",
+      "meaning": "Two even scoring threats.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "Out: Damian Lillard (POR), Cameron Boozer and Jerami Grant (MEM); Jrue Holiday (POR) day-to-day",
+      "meaning": "Both sides are missing key pieces.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        }
+      ],
+      "asOf": "Dec 4, 9:40 PM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First meeting: MEM 124, POR 103 (Oct 29)",
+      "meaning": "Memphis won the first meeting by 21.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Moda Center, Portland: Pete Forsyth, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Moda_Center_and_Memorial_Coliseum_from_the_air.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated.",
+  "relatedRecaps": [
+    "2026-12-05-mem-por-recap"
+  ]
+}

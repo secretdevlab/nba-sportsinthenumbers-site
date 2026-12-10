@@ -1,0 +1,102 @@
+{
+  "key": "2026-12-06-wsh-ny-preview",
+  "videoId": "b1YahidU3Zg",
+  "type": "preview",
+  "title": "Wizards vs Knicks: Both Teams Lost 4 Straight. One Streak Ends Sunday",
+  "game": {
+    "away": "Washington Wizards",
+    "awayAbbr": "WSH",
+    "home": "New York Knicks",
+    "homeAbbr": "NY",
+    "date": "2026-12-06",
+    "tipTimePT": "3:00 PM PT",
+    "venue": "Madison Square Garden"
+  },
+  "preGameNotice": "Pre-game info as of Dec 6, 7:28 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 6, 7:28 AM PT",
+    "injuries": "Dec 6, 7:28 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "NY -9.5 (opened -12.5); moneyline NY -468 / WSH +361; total 216.5",
+      "meaning": "Knicks by 9.5: the books expect a comfortable New York win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+        }
+      ],
+      "asOf": "Dec 6, 7:28 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "NY 12-10 (L4, 6-4 last 10, 6th in East); WSH 7-15 (L4, 3-7 last 10, 12th in East)",
+      "meaning": "Both teams have lost 4 straight. One streak ends Sunday. Knicks won 6 of 10; Wizards won just 3 of 10.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Defensive rating rank: Knicks 7th, Wizards 25th",
+      "meaning": "Knicks defense ranks 7th. Wizards rank 25th.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Jalen Brunson (NY): 25.3 PPG vs Anthony Davis (WSH): 24.9 PPG",
+      "meaning": "Brunson 25.3 vs. Davis 24.9: nearly even.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "NY: Jordan Clarkson out; OG Anunoby and Jaden Akins game-time decisions. WSH: Deandre Ayton game-time decision; Tristan Vukcevic, Felix Okpara (suspension), Justin Champagnie, Jamir Watkins out",
+      "meaning": "Anunoby and Ayton are both game-time decisions.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+        }
+      ],
+      "asOf": "Dec 6, 7:28 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First of four meetings this season",
+      "meaning": "The two teams haven't met yet this season.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937099"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Madison Square Garden: Emmanuel Milou from Montreal, Canada, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_sold-out_(4905954113).jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

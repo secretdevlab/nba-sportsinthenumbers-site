@@ -1,0 +1,101 @@
+{
+  "key": "2026-12-10-okc-phx-preview",
+  "videoId": "g1kyFir37Ow",
+  "type": "preview",
+  "title": "The Thunder Lost 7 of 10… and They're Still Favored?",
+  "game": {
+    "away": "Oklahoma City Thunder",
+    "awayAbbr": "OKC",
+    "home": "Phoenix Suns",
+    "homeAbbr": "PHX",
+    "date": "2026-12-10",
+    "tipTimePT": "6:00 PM PT",
+    "venue": "Mortgage Matchup Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 9, 7:03 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 9, 7:03 AM PT",
+    "injuries": "Dec 9, 7:03 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "OKC -2.5; moneyline OKC -140 / PHX +118; total 221.5 (opened 222.5)",
+      "meaning": "Thunder by 2.5: close to a coin flip.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937113"
+        }
+      ],
+      "asOf": "Dec 9, 7:03 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "OKC 11-12 (L2, 3-7 last 10, 5-8 road, 10th in West); PHX 10-12 (L1, 5-5 last 10, 6-6 home, 11th in West)",
+      "meaning": "Thunder lost 7 of 10, still favored in Phoenix. Suns 5-5 in last 10; Thunder 3-7.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Defensive rating rank: Thunder 9th, Suns 19th",
+      "meaning": "Thunder defense ranks 9th; Suns 19th.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Shai Gilgeous-Alexander (OKC): 31.6 PPG (tied 2nd in NBA) vs Devin Booker (PHX): 24.8 PPG (leads Suns)",
+      "meaning": "Gilgeous-Alexander 31.6 vs. Booker 24.8.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "OKC: Jalen Williams, Chet Holmgren, Cason Wallace, Thomas Sorber, Jaylin Williams out. PHX: Mark Williams out; Dejounte Murray listed out (not injury related)",
+      "meaning": "Thunder without Jalen Williams, Holmgren and Wallace.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937113"
+        }
+      ],
+      "asOf": "Dec 9, 7:03 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Season series: OKC won the first meeting 125-114 on Oct 26",
+      "meaning": "Oklahoma City won the first meeting by 11.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937113"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

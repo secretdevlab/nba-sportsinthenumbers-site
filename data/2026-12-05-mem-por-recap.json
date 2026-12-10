@@ -1,0 +1,158 @@
+{
+  "key": "2026-12-05-mem-por-recap",
+  "videoId": "D0Scfp-Ad9w",
+  "type": "recap",
+  "title": "Grizzlies Stun Favored Blazers With a 17-0 Run",
+  "game": {
+    "away": "Memphis Grizzlies",
+    "awayAbbr": "MEM",
+    "home": "Portland Trail Blazers",
+    "homeAbbr": "POR",
+    "date": "2026-12-05",
+    "finalScore": "MEM 102, POR 88",
+    "event": "NBA Cup quarterfinal",
+    "venue": "Moda Center"
+  },
+  "resultsNotice": "Final stats, locked Dec 6, 2026, 8:10 AM PT.",
+  "stats": [
+    {
+      "label": "Final score",
+      "value": "MEM 102, POR 88 (MEM 16-8, POR 15-8)",
+      "meaning": "Portland was favored at home and lost by 14.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Quarter-by-quarter",
+      "value": "MEM 19-32-23-28 = 102; POR 23-19-18-28 = 88",
+      "meaning": "Memphis took control in the 2nd quarter and never trailed again.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Turning point",
+      "value": "28-20 Portland (11:10 left in the 2nd) to 37-28 Memphis (6:17 left in the 2nd) = 17-0 run",
+      "meaning": "Down 8, Memphis scored 17 straight and never trailed again.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Cam Spencer (MEM, bench)",
+      "value": "24 PTS, 5-8 3PT, 7 AST off the bench",
+      "meaning": "Spencer's 24 off the bench topped every Memphis starter.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Other scorers",
+      "value": "Ja Morant (POR): 26 PTS; Deni Avdija (POR): 23 PTS, 9 REB, 1-6 FT; Ty Jerome (MEM): 15 PTS",
+      "meaning": "Morant scored a game-high 26 against his former team.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Portland shooting",
+      "value": "34-94 FG (36.2%), 5-14 FT (35.7%), 15-47 3PT",
+      "meaning": "Favored Portland made 36% of its shots and 36% of its free throws.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Rebounds",
+      "value": "MEM 59, POR 44 (box score)",
+      "meaning": "Memphis won the glass by 15.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    },
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "POR -3.5 (MEM won by 14); total 222.5 (190 points scored)",
+      "meaning": "Blazers were 3.5-point favorites and lost by 14; 190 points, way under.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "value": "Memphis hosts San Antonio on Tuesday in the NBA Cup semifinals",
+      "meaning": "Memphis hosts San Antonio on Tuesday with a Cup final spot at stake.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612050POR.html"
+        }
+      ]
+    }
+  ],
+  "previewCheck": "The Grizzlies' skid ended and they now have 11 road wins, but our key matchup went to Portland: Deni Avdija 23, Ty Jerome 15.",
+  "relatedPreview": "2026-12-05-mem-por-preview",
+  "photoCredits": [
+    "Player headshots: NBA.com (official 2026-27 headshots)",
+    "Team logos: official team logos"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

@@ -1,0 +1,202 @@
+{
+  "key": "2026-12-08-sa-mem-recap",
+  "videoId": "6Vy_jtuLYG0",
+  "type": "recap",
+  "title": "Wembanyama Outscored Memphis by Himself in the 1st Quarter",
+  "game": {
+    "away": "San Antonio Spurs",
+    "awayAbbr": "SA",
+    "home": "Memphis Grizzlies",
+    "homeAbbr": "MEM",
+    "date": "2026-12-08",
+    "finalScore": "SA 109, MEM 91",
+    "event": "NBA Cup semifinal"
+  },
+  "resultsNotice": "Final stats, locked Dec 9, 2026, 8:15 AM PT.",
+  "stats": [
+    {
+      "label": "Final score",
+      "value": "SA 109, MEM 91 (SA 20-5, MEM 16-9)",
+      "meaning": "San Antonio won by 18 and advanced to the NBA Cup final.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Quarter-by-quarter",
+      "value": "SA 28-34-26-21 = 109; MEM 19-30-21-21 = 91",
+      "meaning": "San Antonio led after every quarter.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "1st quarter",
+      "value": "Wembanyama 20, Grizzlies 19 (SA led 28-19)",
+      "meaning": "Wembanyama alone outscored Memphis 20-19 in the 1st quarter.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Victor Wembanyama (SA)",
+      "value": "35 PTS, 14 REB, 3 BLK, 11-24 FG, 4-9 3PT, 9-11 FT",
+      "meaning": "35 points and 14 boards, with all 4 of his threes in the 1st quarter.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Other Spurs",
+      "value": "Stephon Castle: 20 PTS; Devin Vassell 16; De'Aaron Fox 13 PTS, 7 AST",
+      "meaning": "Castle added 20 points.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Grizzlies scorers",
+      "value": "Cedric Coward (MEM): 17 PTS, 8 REB; Cam Spencer 15 PTS, 6 REB, 6 AST",
+      "meaning": "Coward led Memphis with 17.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Largest Memphis lead",
+      "value": "0 (Spurs led from the first basket)",
+      "meaning": "San Antonio led wire to wire: the Grizzlies never held a lead.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Turning point",
+      "value": "Memphis within 98-89 with 4:32 left, then an 8-0 Spurs run to 106-89",
+      "meaning": "Memphis got within 9, then San Antonio scored the next 8.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Free throws",
+      "value": "SA 26-32, MEM 13-17",
+      "meaning": "Spurs made 26 free throws; Memphis attempted only 17.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "3-pointers",
+      "value": "SA 15-43 (35%), MEM 10-40 (25%)",
+      "meaning": "San Antonio made more threes and shot a higher percentage from deep.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    },
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "Preview line SA -8.5, total 219.5; closing SA -9.5, total 218.5. SA won by 18; 200 points scored",
+      "meaning": "Favored by 8.5 in our preview, San Antonio won by 18.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "value": "Spurs face the Boston Celtics in the NBA Cup final on Friday in Indianapolis",
+      "meaning": "Spurs face the Celtics in the NBA Cup final Friday.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937080"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612080MEM.html"
+        }
+      ]
+    }
+  ],
+  "previewCheck": "Our Dec 8 preview pointed out Memphis was 11-3 on the road but only 5-5 at home. They lost at home again and are now 5-6 there. Ty Jerome (questionable, hamstring) did not play. Favored by 8.5 in our preview, San Antonio won by 18.",
+  "relatedPreview": "2026-12-08-sa-mem-preview",
+  "photoCredits": [
+    "Player headshots: NBA.com (official 2026-27 headshots: Victor Wembanyama, Stephon Castle); ESPN (Cedric Coward headshot)",
+    "Team logos: official team logos"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

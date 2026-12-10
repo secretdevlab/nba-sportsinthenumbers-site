@@ -1,0 +1,102 @@
+{
+  "key": "2026-12-07-mia-ind-preview",
+  "videoId": "XyKMn0oY7bg",
+  "type": "preview",
+  "title": "The Heat Have Won 9 of Their Last 10. So Why Is Indiana Favored?",
+  "game": {
+    "away": "Miami Heat",
+    "awayAbbr": "MIA",
+    "home": "Indiana Pacers",
+    "homeAbbr": "IND",
+    "date": "2026-12-07",
+    "tipTimePT": "4:00 PM PT",
+    "venue": "Gainbridge Fieldhouse"
+  },
+  "preGameNotice": "Pre-game info as of Dec 7, 6:58 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 7, 6:58 AM PT",
+    "injuries": "Dec 7, 6:45 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "IND -1.5; moneyline IND -114 / MIA -104; total 235.5 (opened 237.5)",
+      "meaning": "Pacers by 1.5: basically a coin flip. The 235.5 total is the highest on tonight's board.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937103"
+        }
+      ],
+      "asOf": "Dec 7, 6:58 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "MIA 14-7 (W4, 9-1 last 10, 2nd in East); IND 8-14 (W2, 4-6 last 10, 11th in East)",
+      "meaning": "Heat won 9 of 10, yet the 8-14 Pacers are favored. Heat won 4 straight; Pacers won 2 straight.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Pace rank: Heat 1st (fastest), Pacers 4th",
+      "meaning": "Fastest pace vs. 4th-fastest: expect lots of points.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Giannis Antetokounmpo (MIA): 28.5 PPG (4th in NBA) vs Pascal Siakam (IND): 22.7 PPG",
+      "meaning": "Giannis 28.5 vs. Siakam 22.7.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "MIA: Giannis Antetokounmpo and Pelle Larsson questionable. IND: Ben Sheppard, Trayce Jackson-Davis, Johnny Furphy, Quenton Jackson out",
+      "meaning": "Giannis is questionable with a sore toe.",
+      "sources": [
+        {
+          "name": "NBA official injury report (Dec 7, 9:45 AM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_45AM.pdf"
+        }
+      ],
+      "asOf": "Dec 7, 6:45 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "First meeting: Heat won 145-125 on Oct 30 in Miami",
+      "meaning": "Miami won the first meeting by 20.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937103"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Gainbridge Fieldhouse: Diego Delso, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Bankers_Life_Fieldhouse,_Indian%C3%A1polis,_Estados_Unidos,_2012-10-22,_DD_01.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

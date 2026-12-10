@@ -1,0 +1,102 @@
+{
+  "key": "2026-12-06-phx-hou-preview",
+  "videoId": "GXR1PWuiYvM",
+  "type": "preview",
+  "title": "Rockets Are 12-1 at Home. Can the Suns Stop Them?",
+  "game": {
+    "away": "Phoenix Suns",
+    "awayAbbr": "PHX",
+    "home": "Houston Rockets",
+    "homeAbbr": "HOU",
+    "date": "2026-12-06",
+    "tipTimePT": "12:30 PM PT",
+    "venue": "Toyota Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 5, 7:01 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 5, 7:01 AM PT",
+    "injuries": "Dec 5, 7:01 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "HOU -9.5 (opened -8.5); moneyline HOU -395 / PHX +312; total 220.5",
+      "meaning": "Houston by 9.5: the books expect a Rockets win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937096"
+        }
+      ],
+      "asOf": "Dec 5, 7:01 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "HOU 17-5 (12-1 at home, W5, 8-2 last 10, 2nd in West); PHX 10-11 (W1, 5-5 last 10, 11th in West)",
+      "meaning": "12-1 at home, but Phoenix beat Houston once already. Houston has won 8 of 10.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Offensive rating rank: HOU 1st, PHX 14th",
+      "meaning": "Houston has the NBA's No. 1 offense.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Devin Booker (PHX): 24.5 PPG (leads PHX); Kevin Durant (HOU): 21.0 PPG, facing his former team",
+      "meaning": "Booker 24.5 vs. Durant 21.0, with Durant against his old team.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "PHX: Mark Williams out (shoulder surgery); HOU: none listed",
+      "meaning": "Phoenix is short a big man. Houston is healthy.",
+      "sources": [
+        {
+          "name": "ESPN injury report",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937096"
+        }
+      ],
+      "asOf": "Dec 5, 7:01 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Season series tied 1-1",
+      "meaning": "Phoenix and Houston have split their two meetings.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937096"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Toyota Center: Hhk1989, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Center_Game_7_2018_playoffs.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

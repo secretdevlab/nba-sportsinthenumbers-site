@@ -1,0 +1,103 @@
+{
+  "key": "2026-12-08-bos-atl-preview",
+  "videoId": "Evz0d8CurPg",
+  "type": "preview",
+  "title": "Hawks Won by ONE in Boston. So Why Are the Celtics Favored?",
+  "game": {
+    "away": "Boston Celtics",
+    "awayAbbr": "BOS",
+    "home": "Atlanta Hawks",
+    "homeAbbr": "ATL",
+    "date": "2026-12-08",
+    "tipTimePT": "4:00 PM PT",
+    "event": "NBA Cup semifinal",
+    "venue": "State Farm Arena"
+  },
+  "preGameNotice": "Pre-game info as of Dec 8, 6:58 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 8, 6:58 AM PT",
+    "injuries": "Dec 8, 6:45 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "BOS -5.5 (opened -4.5); moneyline BOS -197 / ATL +165; total 217.5",
+      "meaning": "Celtics by 5.5: about a two-basket win.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937079"
+        }
+      ],
+      "asOf": "Dec 8, 6:58 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "BOS 15-8 (W3, 4-6 last 10, 2nd in East); ATL 14-8 (W1, 7-3 last 10, 5th in East)",
+      "meaning": "Hawks won by 1 in Boston. Now the Celtics are favored. Celtics won 3 straight; Hawks won 7 of 10.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Defensive rating rank: Celtics 2nd, Hawks 5th",
+      "meaning": "Celtics defense ranks 2nd in the NBA; Hawks 5th.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Jayson Tatum (BOS): 26.0 PPG (8th in NBA) vs Jalen Johnson (ATL): 20.8 PPG (leads Hawks)",
+      "meaning": "Tatum 26.0 vs. Jalen Johnson 20.8.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "ATL: Luguentz Dort, CJ McCollum, Mouhamed Gueye, Asa Newell, Henri Veesaar out. BOS: none listed",
+      "meaning": "Hawks without Dort and McCollum; no Celtics on the report.",
+      "sources": [
+        {
+          "name": "NBA official injury report (Dec 8, 9:45 AM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_45AM.pdf"
+        }
+      ],
+      "asOf": "Dec 8, 6:45 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Season series: Hawks lead 1-0 (ATL 87, BOS 86 at Boston). Winner advances to the NBA Cup final",
+      "meaning": "Atlanta won the only earlier meeting by one point. This is an NBA Cup semifinal, so the winner moves on to the final.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937079"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "State Farm Arena: Bama in ATL, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:State_Farm_Arena_-_Bulls_VS_Hawks_NBA_Game.jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

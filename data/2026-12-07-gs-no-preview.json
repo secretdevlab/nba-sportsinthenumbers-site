@@ -1,0 +1,105 @@
+{
+  "key": "2026-12-07-gs-no-preview",
+  "videoId": "_4Hwk0xuEMc",
+  "type": "preview",
+  "title": "Warriors Are 2-8 on the Road, and Steph Curry Is Questionable",
+  "game": {
+    "away": "Golden State Warriors",
+    "awayAbbr": "GS",
+    "home": "New Orleans Pelicans",
+    "homeAbbr": "NO",
+    "date": "2026-12-07",
+    "tipTimePT": "5:00 PM PT",
+    "venue": "Smoothie King Center"
+  },
+  "preGameNotice": "Pre-game info as of Dec 7, 6:58 AM PT; odds and injuries may have changed.",
+  "asOf": {
+    "odds": "Dec 7, 6:58 AM PT",
+    "injuries": "Dec 7, 6:45 AM PT"
+  },
+  "stats": [
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "GS -2.5 (opened -3.5); moneyline GS -148 / NO +125; total 231.5 (opened 228.5)",
+      "meaning": "Warriors by 2.5: a close game.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        }
+      ],
+      "asOf": "Dec 7, 6:58 AM PT",
+      "category": "odds"
+    },
+    {
+      "label": "Records and form",
+      "value": "GS 11-10 (home 9-2, road 2-8, 3-7 last 10, 9th in West); NO 7-16 (home 4-9, 3-7 last 10, 12th in West)",
+      "meaning": "Warriors: 9-2 at home, 2-8 on the road. Both teams won just 3 of their last 10.",
+      "sources": [
+        {
+          "name": "ESPN standings",
+          "url": "https://www.espn.com/nba/standings"
+        }
+      ],
+      "category": "records"
+    },
+    {
+      "label": "Team ratings",
+      "value": "Defensive rating rank: Warriors 14th, Pelicans tied for 26th",
+      "meaning": "Pelicans defense: tied for 26th.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 team stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027.html"
+        }
+      ],
+      "category": "ratings"
+    },
+    {
+      "label": "Key players",
+      "value": "Stephen Curry (GS): 27.8 PPG (5th in NBA) vs Zion Williamson (NO): 22.5 PPG",
+      "meaning": "Curry 27.8 vs. Zion 22.5.",
+      "sources": [
+        {
+          "name": "Basketball-Reference (2026-27 player per-game stats)",
+          "url": "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
+        }
+      ],
+      "category": "players"
+    },
+    {
+      "label": "Injuries",
+      "value": "GS: Stephen Curry questionable (right oblique tear), Jimmy Butler III, Moses Moody, Kristaps Porzingis out. NO: Bennedict Mathurin questionable, Karlo Matkovic probable",
+      "meaning": "Curry is questionable after missing 9 games.",
+      "sources": [
+        {
+          "name": "NBA official injury report (Dec 7, 9:45 AM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_45AM.pdf"
+        }
+      ],
+      "asOf": "Dec 7, 6:45 AM PT",
+      "category": "injuries"
+    },
+    {
+      "label": "Season series",
+      "value": "Season series tied 1-1: GS won 138-87 at home, NO won 115-94 at home",
+      "meaning": "Each team won its home game in the season series.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds, season series)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937106"
+        }
+      ],
+      "category": "series"
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com",
+    "Smoothie King Center: ajay_suresh, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Smoothie_King_Center_(55151708016).jpg"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated.",
+  "relatedRecaps": [
+    "2026-12-07-gs-no-recap"
+  ]
+}

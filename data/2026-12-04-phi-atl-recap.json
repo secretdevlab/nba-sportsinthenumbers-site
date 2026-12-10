@@ -1,0 +1,156 @@
+{
+  "key": "2026-12-04-phi-atl-recap",
+  "videoId": "Cge84qTG0c0",
+  "type": "recap",
+  "title": "Hawks Erase a 13-Point 76ers Lead With a 30-8 Run",
+  "game": {
+    "away": "Philadelphia 76ers",
+    "awayAbbr": "PHI",
+    "home": "Atlanta Hawks",
+    "homeAbbr": "ATL",
+    "date": "2026-12-04",
+    "finalScore": "ATL 107, PHI 98",
+    "event": "NBA Cup quarterfinal",
+    "venue": "State Farm Arena"
+  },
+  "resultsNotice": "Final stats, locked Dec 5, 2026, 5:15 PM PT.",
+  "stats": [
+    {
+      "label": "Final score",
+      "value": "ATL 107, PHI 98 (ATL 14-8, PHI 18-6)",
+      "meaning": "Philadelphia led by 13 in the 3rd and still lost by 9.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Quarter-by-quarter",
+      "value": "PHI 28-31-23-16 = 98; ATL 28-23-26-30 = 107",
+      "meaning": "Atlanta outscored Philadelphia 30-16 in the 4th quarter.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Largest 76ers lead",
+      "value": "PHI led by 13 (75-62, 5:48 left in the 3rd)",
+      "meaning": "Philadelphia led by 13 in the 3rd and still lost.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Turning point",
+      "value": "From 78-65 (4:19 left in the 3rd) to 95-86 Hawks (5:22 left in the 4th) = 30-8 Atlanta run",
+      "meaning": "From 13 down, Atlanta ripped off a 30-8 run to take control.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference play-by-play",
+          "url": "https://www.basketball-reference.com/boxscores/pbp/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Hawks scorers",
+      "value": "Aaron Wiggins: 18 PTS, all in the 4th (off the bench); Jalen Johnson: 23 PTS, 9 REB",
+      "meaning": "Wiggins scored all 18 of his points in the 4th quarter, off the bench.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "76ers scorers",
+      "value": "LeBron James: 28 PTS (season high); Joel Embiid: 24 PTS, 9 AST; Tyrese Maxey: 5-21 FG",
+      "meaning": "LeBron's season-high 28 and Embiid's 24 were not enough.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Paint, rebounds, second half",
+      "value": "Paint points: ATL 58, PHI 40. Rebounds: ATL 49, PHI 32. 76ers shot 11-39 in the second half",
+      "meaning": "Atlanta won the paint 58-40 and the boards 49-32.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    },
+    {
+      "label": "Betting line (DraftKings)",
+      "value": "PHI -1.5 (ATL won by 9); total 226.5 (205 points scored)",
+      "meaning": "Hawks were 1.5-point underdogs and won by 9; 205 points, well under.",
+      "sources": [
+        {
+          "name": "ESPN game page (DraftKings odds)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "value": "Hawks into the NBA Cup semifinals, to face the Boston-Detroit winner",
+      "meaning": "Atlanta is in the Cup semis for the 2nd time in 3 years.",
+      "sources": [
+        {
+          "name": "ESPN box score and game summary",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909450"
+        },
+        {
+          "name": "Basketball-Reference box score",
+          "url": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
+        }
+      ]
+    }
+  ],
+  "photoCredits": [
+    "Player headshots: NBA.com (official 2026-27 headshots)",
+    "Team logos: official team logos"
+  ],
+  "disclaimer": "Not betting advice. Not affiliated with the NBA or its teams.",
+  "narrationDisclosure": "Narration is AI-generated (ElevenLabs voice) and the sound effects and stat graphics are computer-generated."
+}

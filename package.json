@@ -1,0 +1,17 @@
+{
+  "name": "hoops-in-the-numbers",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "check": "npm run build && npm run verify"
+  },
+  "devDependencies": {
+    "@fontsource/montserrat": "^5.3.1",
+    "sharp": "^0.35.6"
+  }
+}
