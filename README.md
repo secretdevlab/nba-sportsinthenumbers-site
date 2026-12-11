@@ -6,12 +6,12 @@ Pre-game previews, post-game recaps, and longer breakdowns. Every figure on a vi
 
 ## Brand
 
-The live YouTube channel avatar and banner are the logo and hero. They replace the mockup art from the original seed (`logo_stacked_600.png`, `banner_2560x1440.png`, and `brand/design-reference/`). Those mockup files are not in this repo.
+`data/brand/logo.png` and `data/brand/banner.png` are the Basketball In The Numbers logo and hero. The build resizes the logo for the header, favicon, and apple-touch icon, and writes WebP plus a JPEG fallback for the banner. The default Open Graph image is a 1200×630 center crop of the banner. The earlier Hoops avatar and strip banner are not used.
 
 | File | Use |
 | --- | --- |
-| `data/brand/channel_avatar_900.jpg` | Official avatar, 900×900, pure black background. Header, hero, favicon, apple-touch icon, and the default Open Graph image. It is only resized, never recolored. |
-| `data/brand/channel_banner_2560.jpg` | Official channel banner, 2560×424. Home hero. |
+| `data/brand/logo.png` | Square logo on black. Header, hero mark, favicon, and apple-touch icon. It is only resized, never recolored. |
+| `data/brand/banner.png` | 16:9 hero banner. Homepage banner, with a centered 1200×630 crop for the default social image. |
 | `data/brand/palette.json` | Official colors and type. |
 
 Colors: orange `#FD7108`, black `#000000`, white `#FFFFFF`, secondary text `#E0E0E1`, shade `#45220D`. Red (`#FF4D4D`) is only for loss and OUT indicators. Type is self-hosted Montserrat Black / ExtraBold, with italic for accent words such as “Numbers”.

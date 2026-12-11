@@ -157,11 +157,14 @@ for (const video of index) {
 }
 check((home.match(/data-gtag-event="subscribe_click"/g) || []).length >= 2, "home subscribe events");
 check(home.includes(config.tagline), "home tagline");
-check(fs.existsSync(path.join(dist, "media", "brand", "channel_avatar_900.jpg")), "original avatar");
-check(fs.existsSync(path.join(dist, "media", "brand", "channel_banner_2560.jpg")), "original banner");
+check(home.includes("/assets/brand/banner-640.webp"), "home banner webp");
+check(home.includes("/assets/brand/logo-180.webp"), "home logo webp");
+check(!home.includes("channel_avatar") && !home.includes("channel_banner"), "home still uses the old logo files");
 check(fs.existsSync(path.join(dist, "favicon.ico")), "favicon");
 check(fs.existsSync(path.join(dist, "apple-touch-icon.png")), "apple touch icon");
 check(fs.existsSync(path.join(dist, "assets", "brand", "og-default.jpg")), "og image");
+check(fs.existsSync(path.join(dist, "assets", "brand", "banner-1280.jpg")), "banner fallback");
+check(!files.some((file) => /channel_avatar|channel_banner/.test(file)), "old logo files published");
 
 for (const [name, html] of pages) {
   const attrs = [

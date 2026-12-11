@@ -1,6 +1,6 @@
 {
   "name": "Basketball In The Numbers official channel palette",
-  "note": "Sampled from the live YouTube channel avatar (data/brand/channel_avatar_900.jpg). This replaces the mockup palette in the site seed (orange #F37021, logo_stacked_600.png, and banner_2560x1440.png). Those mockup files are not part of this site.",
+  "note": "Orange, black, white, and shade sampled from the Basketball In The Numbers logo (data/brand/logo.png). The logo and banner files are resized for the site and are not recolored.",
   "colors": {
     "orange": {
       "hex": "#FD7108",
@@ -33,7 +33,7 @@
     "accent": "Black Italic and ExtraBold Italic for accent words such as Numbers"
   },
   "assets": {
-    "channel_avatar_900.jpg": "Official YouTube channel avatar, 900x900, pure black background. Used for the header, hero, favicon, apple-touch icon, and the default Open Graph image.",
-    "channel_banner_2560.jpg": "Official YouTube channel banner, 2560x424. Used for the home hero."
+    "logo.png": "Square Basketball In The Numbers logo on black. Header, favicon, apple-touch icon.",
+    "banner.png": "16:9 hero banner. Homepage hero and the 1200x630 default Open Graph image."
   }
 }

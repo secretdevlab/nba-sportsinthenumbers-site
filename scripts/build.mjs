@@ -217,8 +217,8 @@ function header(current) {
 <div class="wrap header-inner">
 <a class="brand" href="/">
 <picture>
-<source type="image/webp" srcset="/assets/brand/avatar-180.webp 1x, /assets/brand/avatar-360.webp 2x">
-<img src="/assets/brand/avatar-180.jpg" alt="${escapeHtml(config.channelName)}" width="48" height="48">
+<source type="image/webp" srcset="/assets/brand/logo-180.webp 1x, /assets/brand/logo-360.webp 2x">
+<img src="/assets/brand/logo-180.png" alt="${escapeHtml(config.channelName)}" width="48" height="48">
 </picture>
 </a>
 <nav class="nav" aria-label="Primary">
@@ -399,7 +399,7 @@ function videoPage(video, byKey) {
       url: `${config.siteUrl}/`,
       logo: {
         "@type": "ImageObject",
-        url: `${config.siteUrl}/media/brand/channel_avatar_900.jpg`,
+        url: `${config.siteUrl}/icon-512.png`,
       },
     },
   };
@@ -617,38 +617,41 @@ function buildFonts() {
 }
 
 async function buildImages(videos) {
-  const avatar = path.join(dataDir, "brand", "channel_avatar_900.jpg");
-  const banner = path.join(dataDir, "brand", "channel_banner_2560.jpg");
-  const avatarMeta = await sharp(avatar).metadata();
+  const logo = path.join(dataDir, "brand", "logo.png");
+  const banner = path.join(dataDir, "brand", "banner.png");
+  const logoMeta = await sharp(logo).metadata();
   const bannerMeta = await sharp(banner).metadata();
-  if (avatarMeta.width !== 900 || avatarMeta.height !== 900) fail("Avatar is not 900x900");
-  if (bannerMeta.width !== 2560 || bannerMeta.height !== 424) fail("Banner is not 2560x424");
+  if (!logoMeta.width || logoMeta.width !== logoMeta.height) fail("Logo is not square");
+  const ratio = bannerMeta.width / bannerMeta.height;
+  if (Math.abs(ratio - 16 / 9) > 0.03) fail(`Banner is not 16:9 (${bannerMeta.width}x${bannerMeta.height})`);
 
-  fs.mkdirSync(path.join(dist, "media", "brand"), { recursive: true });
   fs.mkdirSync(path.join(dist, "assets", "brand"), { recursive: true });
-  fs.copyFileSync(avatar, path.join(dist, "media", "brand", "channel_avatar_900.jpg"));
-  fs.copyFileSync(banner, path.join(dist, "media", "brand", "channel_banner_2560.jpg"));
-
-  await sharp(banner).webp({ quality: 80 }).toFile(path.join(dist, "assets", "brand", "banner-2560.webp"));
-  await sharp(banner)
-    .resize({ width: 1280 })
-    .webp({ quality: 80 })
-    .toFile(path.join(dist, "assets", "brand", "banner-1280.webp"));
 
   for (const size of [180, 360]) {
-    await sharp(avatar)
+    await sharp(logo)
       .resize(size, size)
-      .webp({ quality: 84 })
-      .toFile(path.join(dist, "assets", "brand", `avatar-${size}.webp`));
-    await sharp(avatar)
-      .resize(size, size)
-      .jpeg({ quality: 86, mozjpeg: true })
-      .toFile(path.join(dist, "assets", "brand", `avatar-${size}.jpg`));
+      .webp({ quality: 82 })
+      .toFile(path.join(dist, "assets", "brand", `logo-${size}.webp`));
   }
+  await sharp(logo)
+    .resize(180, 180)
+    .png({ compressionLevel: 9 })
+    .toFile(path.join(dist, "assets", "brand", "logo-180.png"));
+
+  for (const width of [640, 960, 1600]) {
+    await sharp(banner)
+      .resize({ width, withoutEnlargement: true })
+      .webp({ quality: 76 })
+      .toFile(path.join(dist, "assets", "brand", `banner-${width}.webp`));
+  }
+  await sharp(banner)
+    .resize({ width: 1280, withoutEnlargement: true })
+    .jpeg({ quality: 80, mozjpeg: true })
+    .toFile(path.join(dist, "assets", "brand", "banner-1280.jpg"));
 
   const icoImages = [];
   for (const size of [16, 32, 48, 180, 192, 512]) {
-    const png = await sharp(avatar).resize(size, size).png().toBuffer();
+    const png = await sharp(logo).resize(size, size).png({ compressionLevel: 9 }).toBuffer();
     const filename =
       size === 180 ? "apple-touch-icon.png" : size === 192 ? "icon-192.png" : size === 512 ? "icon-512.png" : `favicon-${size}.png`;
     fs.writeFileSync(path.join(dist, filename), png);
@@ -656,13 +659,13 @@ async function buildImages(videos) {
   }
   fs.writeFileSync(path.join(dist, "favicon.ico"), pngsToIco(icoImages));
 
-  const logo = await sharp(avatar).resize(520, 520).jpeg({ quality: 86 }).toBuffer();
-  await sharp({
-    create: { width: 1200, height: 630, channels: 3, background: { r: 0, g: 0, b: 0 } },
-  })
-    .composite([{ input: logo, gravity: "center" }])
-    .jpeg({ quality: 86 })
-    .toFile(path.join(dist, "assets", "brand", "og-default.jpg"));
+  const ogPath = path.join(dist, "assets", "brand", "og-default.jpg");
+  await sharp(banner)
+    .resize(1200, 630, { fit: "cover", position: "centre" })
+    .jpeg({ quality: 82, mozjpeg: true })
+    .toFile(ogPath);
+  const ogMeta = await sharp(ogPath).metadata();
+  if (ogMeta.width !== 1200 || ogMeta.height !== 630) fail("Open Graph image is not 1200x630");
 
   fs.mkdirSync(path.join(dist, "media", "thumbnails"), { recursive: true });
   fs.mkdirSync(path.join(dist, "assets", "thumbnails"), { recursive: true });
@@ -679,6 +682,8 @@ async function buildImages(videos) {
       .webp({ quality: 76 })
       .toFile(path.join(dist, "assets", "thumbnails", `${video.key}-640.webp`));
   }
+
+  return { bannerWidth: bannerMeta.width, bannerHeight: bannerMeta.height };
 }
 
 function pageContains(html, snippets, label) {
@@ -700,7 +705,7 @@ async function main() {
 
   const videos = loadVideos();
   buildFonts();
-  await buildImages(videos);
+  const brand = await buildImages(videos);
   const byKey = new Map(videos.map((video) => [video.key, video]));
   const credits = uniqueCredits(videos);
   const newest = ymdInPT(videos[0].publishedAt);
@@ -708,11 +713,14 @@ async function main() {
 
   const homeBody = `<section class="hero">
 <picture class="hero-banner">
-<source type="image/webp" srcset="/assets/brand/banner-1280.webp 1280w, /assets/brand/banner-2560.webp 2560w" sizes="100vw">
-<img src="/media/brand/channel_banner_2560.jpg" alt="" width="2560" height="424" fetchpriority="high" decoding="async">
+<source type="image/webp" srcset="/assets/brand/banner-640.webp 640w, /assets/brand/banner-960.webp 960w, /assets/brand/banner-1600.webp 1600w" sizes="100vw">
+<img src="/assets/brand/banner-1280.jpg" alt="" width="${brand.bannerWidth}" height="${brand.bannerHeight}" fetchpriority="high" decoding="async">
 </picture>
 <div class="wrap hero-id">
-<img class="hero-mark" src="/assets/brand/avatar-360.jpg" alt="" width="140" height="140">
+<picture>
+<source type="image/webp" srcset="/assets/brand/logo-180.webp 1x, /assets/brand/logo-360.webp 2x">
+<img class="hero-mark" src="/assets/brand/logo-180.png" alt="" width="140" height="140">
+</picture>
 <div>
 <h1>Basketball In The <em>Numbers</em></h1>
 <p class="tagline">${escapeHtml(config.tagline)}</p>
