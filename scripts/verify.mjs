@@ -86,7 +86,7 @@ check(css.includes("--loss"), "css missing loss color");
 check(!css.toLowerCase().includes("#f37021"), "css still has mockup orange");
 
 const cname = fs.readFileSync(path.join(dist, "CNAME"), "utf8");
-check(cname === "nba.sportsinthenumbers.com\n", `CNAME bytes ${JSON.stringify(cname)}`);
+check(cname === "basketball.sportsinthenumbers.com\n", `CNAME bytes ${JSON.stringify(cname)}`);
 
 const robots = fs.readFileSync(path.join(dist, "robots.txt"), "utf8");
 check(robots.includes(`Sitemap: ${config.siteUrl}/sitemap.xml`), "robots sitemap");

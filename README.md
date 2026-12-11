@@ -1,6 +1,6 @@
-# Hoops In the Numbers
+# Basketball In The Numbers
 
-Static site for the faceless NBA YouTube channel [Hoops In the Numbers](https://www.youtube.com/@hoopsinthenumbers), served at [nba.sportsinthenumbers.com](https://nba.sportsinthenumbers.com).
+Static site for the faceless NBA YouTube channel [Basketball In The Numbers](https://www.youtube.com/@hoopsinthenumbers), served at [basketball.sportsinthenumbers.com](https://basketball.sportsinthenumbers.com).
 
 Pre-game previews, post-game recaps, and longer breakdowns. Every figure on a video page is copied from that video's locked stats file: the label, the value, what it means, and the source link. The site does not recompute, round, or add numbers.
 
@@ -78,7 +78,7 @@ Do not add private or unlisted videos. Do not invent stats, quotes, or sources.
 `dist/CNAME` is exactly:
 
 ```
-nba.sportsinthenumbers.com
+basketball.sportsinthenumbers.com
 ```
 
 The same hostname is in the repo-root `CNAME` file.
@@ -86,8 +86,8 @@ The same hostname is in the repo-root `CNAME` file.
 ### GitHub settings the repo owner needs
 
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.** The workflow cannot publish until this is selected.
-2. After the first successful deploy, set the **custom domain** to `nba.sportsinthenumbers.com`. The CNAME file in the uploaded site matches that host.
-3. At the DNS host, add a **CNAME** record for `nba.sportsinthenumbers.com` pointing at `secretdevlab.github.io`.
+2. After the first successful deploy, set the **custom domain** to `basketball.sportsinthenumbers.com`. The CNAME file in the uploaded site matches that host.
+3. At the DNS host, add a **CNAME** record for `basketball.sportsinthenumbers.com` pointing at `secretdevlab.github.io`.
 4. After the certificate is issued, turn on **Enforce HTTPS**.
 
 Until the custom domain is attached, GitHub serves the project site at `https://secretdevlab.github.io/nba-sportsinthenumbers-site/`. This build uses root-absolute paths, so it is meant to be served from the domain root, not from a project subpath.

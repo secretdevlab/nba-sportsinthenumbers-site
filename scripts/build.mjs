@@ -693,7 +693,7 @@ function pageContains(html, snippets, label) {
 
 async function main() {
   selfTest();
-  if (config.siteUrl !== "https://nba.sportsinthenumbers.com") fail("Unexpected site URL");
+  if (config.siteUrl !== "https://basketball.sportsinthenumbers.com") fail("Unexpected site URL");
   fs.rmSync(dist, { recursive: true, force: true });
   fs.mkdirSync(dist, { recursive: true });
   fs.mkdirSync(path.join(dist, "assets", "fonts"), { recursive: true });
@@ -714,7 +714,7 @@ async function main() {
 <div class="wrap hero-id">
 <img class="hero-mark" src="/assets/brand/avatar-360.jpg" alt="" width="140" height="140">
 <div>
-<h1>Hoops In the <em>Numbers</em></h1>
+<h1>Basketball In The <em>Numbers</em></h1>
 <p class="tagline">${escapeHtml(config.tagline)}</p>
 <p class="lede">Pre-game previews, post-game recaps, and longer breakdowns. Every figure on a video page is the locked value from that video, with its source.</p>
 ${subscribeLink("btn", "Subscribe on YouTube")}
@@ -732,7 +732,7 @@ ${videoGrid(videos)}
   const home = layout({
     title: `${config.channelName} | NBA matchups, stats, trends, analysis`,
     description:
-      "Pre-game previews, post-game recaps, and longer NBA stat breakdowns from Hoops In the Numbers. Every figure on a video page is locked to that video's sources.",
+      "Pre-game previews, post-game recaps, and longer NBA stat breakdowns from Basketball In The Numbers. Every figure on a video page is locked to that video's sources.",
     canonicalPath: "/",
     image: defaultImage,
     imageAlt: config.channelName,
@@ -763,7 +763,7 @@ ${videoGrid(videos)}
 </div>`;
   const archive = layout({
     title: `Videos | ${config.channelName}`,
-    description: "Public previews, recaps, and long videos from Hoops In the Numbers, newest first.",
+    description: "Public previews, recaps, and long videos from Basketball In The Numbers, newest first.",
     canonicalPath: "/videos/",
     image: defaultImage,
     imageAlt: config.channelName,
@@ -779,7 +779,7 @@ ${videoGrid(videos)}
   const aboutBody = `<div class="wrap page-intro prose">
 <h1 class="page-title">About</h1>
 <p class="tagline">${escapeHtml(config.tagline)}</p>
-<p>Hoops In the Numbers is a faceless NBA YouTube channel. The videos are pre-game matchup previews, post-game recaps, and longer stat breakdowns.</p>
+<p>Basketball In The Numbers is a faceless NBA YouTube channel. The videos are pre-game matchup previews, post-game recaps, and longer stat breakdowns.</p>
 <p>This site lists those public videos and the locked figures published with them. Each figure is copied from that video's stats file: the label, the value, what it means, and the source it came from.</p>
 <h2>How stats are sourced and locked</h2>
 <p>Nothing on a video page is recomputed. Values are not rounded, re-ranked, or combined, and this site does not add numbers from anywhere else.</p>
@@ -798,7 +798,7 @@ ${videoGrid(videos)}
   const about = layout({
     title: `About | ${config.channelName}`,
     description:
-      "What Hoops In the Numbers publishes, how the locked stats and sources are shown, and the site disclaimers.",
+      "What Basketball In The Numbers publishes, how the locked stats and sources are shown, and the site disclaimers.",
     canonicalPath: "/about/",
     image: defaultImage,
     imageAlt: config.channelName,
@@ -842,7 +842,7 @@ ${videoGrid(videos)}
 
   const missing = layout({
     title: `Page not found | ${config.channelName}`,
-    description: "That page is not on the Hoops In the Numbers site.",
+    description: "That page is not on the Basketball In The Numbers site.",
     canonicalPath: "",
     image: defaultImage,
     imageAlt: config.channelName,
@@ -881,13 +881,13 @@ ${urls
     "robots.txt",
     `User-agent: *\nAllow: /\n\nSitemap: ${config.siteUrl}/sitemap.xml\n`,
   );
-  writeFile("CNAME", "nba.sportsinthenumbers.com\n");
+  writeFile("CNAME", "basketball.sportsinthenumbers.com\n");
   writeFile(
     "site.webmanifest",
     `${JSON.stringify(
       {
         name: config.channelName,
-        short_name: "Hoops",
+        short_name: "Basketball",
         icons: [
           { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
           { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
