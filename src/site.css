@@ -111,6 +111,7 @@ img {
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.15rem;
   margin-left: auto;
 }

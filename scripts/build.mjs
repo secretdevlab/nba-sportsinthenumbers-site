@@ -201,6 +201,7 @@ function footer(credits) {
 <p class="disclaimer">${escapeHtml(REQUIRED_DISCLAIMER)}</p>
 <p>${escapeHtml(REQUIRED_NARRATION)}</p>
 <p>${subscribeLink("", "Subscribe on YouTube")} · ${channelLink("YouTube channel")}</p>
+<p><a href="https://sportsinthenumbers.com">Part of the Sports In The Numbers network</a></p>
 ${creditBlock}
 </div>
 </footer>`;
@@ -223,6 +224,7 @@ function header(current) {
 <nav class="nav" aria-label="Primary">
 ${item("/videos/", "videos", "Videos")}
 ${item("/about/", "about", "About")}
+<a href="https://sportsinthenumbers.com">Sports In The Numbers</a>
 </nav>
 ${subscribeLink("btn", "Subscribe", "on YouTube")}
 </div>

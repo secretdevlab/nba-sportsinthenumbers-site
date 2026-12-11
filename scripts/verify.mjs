@@ -63,6 +63,16 @@ for (const file of htmlFiles) {
   }
 }
 
+for (const [name, html] of pages) {
+  const hubs = [...html.matchAll(/<a\b[^>]*href="https:\/\/sportsinthenumbers\.com"[^>]*>/g)];
+  check(hubs.length >= 2, `${name} should link to the network hub twice`);
+  for (const hub of hubs) {
+    check(!/target=/.test(hub[0]), `${name} hub link should stay in the same tab`);
+  }
+  check(html.includes(">Sports In The Numbers<"), `${name} missing header hub label`);
+  check(html.includes(">Part of the Sports In The Numbers network<"), `${name} missing footer hub label`);
+}
+
 check(pages.has("404.html"), "missing 404");
 check(pages.get("404.html")?.includes('content="noindex"'), "404 should be noindex");
 check(pages.get("about/index.html")?.includes("This site uses Google Analytics for anonymous traffic stats."), "about privacy note");
