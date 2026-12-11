@@ -1,6 +1,6 @@
 # Basketball In The Numbers
 
-Static site for the faceless NBA YouTube channel [Basketball In The Numbers](https://www.youtube.com/@hoopsinthenumbers), served at [basketball.sportsinthenumbers.com](https://basketball.sportsinthenumbers.com).
+Static site for the faceless NBA YouTube channel [Basketball In The Numbers](https://www.youtube.com/@BasketballInTheNumbers), served at [basketball.sportsinthenumbers.com](https://basketball.sportsinthenumbers.com).
 
 Pre-game previews, post-game recaps, and longer breakdowns. Every figure on a video page is copied from that video's locked stats file: the label, the value, what it means, and the source link. The site does not recompute, round, or add numbers.
 

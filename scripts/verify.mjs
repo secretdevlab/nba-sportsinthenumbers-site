@@ -157,6 +157,11 @@ for (const video of index) {
 }
 check((home.match(/data-gtag-event="subscribe_click"/g) || []).length >= 2, "home subscribe events");
 check(home.includes(config.tagline), "home tagline");
+check(home.includes("https://www.youtube.com/@BasketballInTheNumbers"), "home channel handle");
+for (const [name, html] of pages) {
+  check(!/youtube\.com\/@hoopsinthenumbers/i.test(html), `${name} still links to the old YouTube handle`);
+  check(!/Hoops In The Numbers|#HoopsInTheNumbers/i.test(html), `${name} still uses the old channel name`);
+}
 check(home.includes("/assets/brand/banner-640.webp"), "home banner webp");
 check(home.includes("/assets/brand/logo-180.webp"), "home logo webp");
 check(!home.includes("channel_avatar") && !home.includes("channel_banner"), "home still uses the old logo files");
